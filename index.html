@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio — Victor Queiroga · QSI | Queiroga Soluções em TI</title>
+<meta name="description" content="Portfólio de Victor Queiroga, fundador da QSI: infraestrutura de TI, redes, Wi-Fi, telefonia IP, servidores e sistemas web em Belo Horizonte.">
+<meta property="og:title" content="Portfólio — Victor Queiroga · QSI">
+<meta property="og:description" content="Infraestrutura de TI, redes, telefonia IP, servidores e sistemas web.">
+<meta property="og:image" content="img/rack-cabeamento.webp">
+<link rel="icon" href="img/qsi-q-mark.webp">
+<style>
+:root{
+  --ink:#0F172A; --ink2:#111c33; --line:#1f2a44; --text:#e2e8f0; --muted:#94a3b8;
+  --blue:#1E40AF; --sky:#38BDF8; --sky2:#7dd3fc; --card:#0b1324;
+  --radius:16px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* topo */
+header.nav{position:sticky;top:0;z-index:10;background:rgba(15,23,42,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;letter-spacing:.02em}
+.brand img{width:28px;height:28px}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--muted);font-size:.93rem}
+.nav ul a:hover{color:var(--text);text-decoration:none}
+@media (max-width:760px){.nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:88px 0 72px;
+  background:radial-gradient(900px 420px at 85% -10%,rgba(56,189,248,.18),transparent 60%),
+             radial-gradient(700px 400px at -10% 110%,rgba(30,64,175,.35),transparent 60%)}
+.hero .wrap.top{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.eyebrow{color:var(--sky);font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.08;margin:.4em 0 .35em;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--sky),#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#cbd5e1;font-size:1.12rem;max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.95rem}
+.btn.primary{background:var(--sky);color:var(--ink)}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.photo{position:relative;justify-self:center}
+.photo img{width:min(340px,80vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(56,189,248,.45)}
+.photo .tag{position:absolute;left:-18px;bottom:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.85rem}
+.photo .tag b{display:block;color:var(--sky)}
+@media (max-width:860px){.hero .wrap.top{grid-template-columns:1fr}.photo{order:-1}}
+
+/* números */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:56px}
+.stats div{background:var(--ink2);padding:22px}
+.stats b{display:block;font-size:1.9rem;color:var(--text);letter-spacing:-.02em}
+.stats span{color:var(--muted);font-size:.88rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* seções */
+section{padding:84px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3em 0 .2em;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:68ch;margin:0 0 36px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.chips li{font-size:.76rem;color:var(--sky2);background:rgba(56,189,248,.08);border:1px solid rgba(56,189,248,.22);padding:3px 10px;border-radius:999px}
+
+/* destaque Nefroclínica */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.feature .body{padding:34px}
+.feature .label{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--sky);padding:4px 10px;border-radius:6px}
+.feature h3{font-size:1.6rem;margin:.6em 0 .2em}
+.feature .where{color:var(--muted);margin:0 0 18px}
+.feature ul.list{margin:0;padding-left:18px}
+.feature ul.list li{margin:.35em 0}
+.feature .side{background:linear-gradient(160deg,#0f1d3d,#0b1324);padding:34px;border-left:1px solid var(--line)}
+.feature .side h4{margin:0 0 12px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.lessons{list-style:none;margin:0;padding:0;counter-reset:l}
+.lessons li{counter-increment:l;position:relative;padding-left:34px;margin:0 0 14px;color:#cbd5e1;font-size:.95rem}
+.lessons li::before{content:counter(l);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:rgba(56,189,248,.15);color:var(--sky);font-size:.75rem;font-weight:700;display:grid;place-items:center}
+@media (max-width:900px){.feature{grid-template-columns:1fr}.feature .side{border-left:0;border-top:1px solid var(--line)}}
+
+/* galeria */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gallery img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{padding:10px 12px;font-size:.82rem;color:var(--muted)}
+.gallery figcaption b{display:block;color:var(--text);font-size:.88rem}
+@media (max-width:960px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:960px){.grid.three{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:700px){.grid,.grid.three{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .shot{background:#0a1020;border-bottom:1px solid var(--line);aspect-ratio:16/9;overflow:hidden}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:left top}
+.card .shot.phone{display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#1c1a2e,#0a1020)}
+.card .shot.phone img{width:auto;height:92%;object-fit:contain;border-radius:14px;border:1px solid #2a2a3a}
+.card .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 .3em;font-size:1.2rem}
+.card .kicker{color:var(--sky);font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card p{margin:.3em 0 .6em;color:#cbd5e1}
+.card ul.pts{margin:.2em 0 0;padding-left:18px;color:#cbd5e1;font-size:.94rem}
+.card ul.pts li{margin:.3em 0}
+.card .more{margin-top:auto;padding-top:14px;font-size:.9rem;font-weight:600}
+.card.wide{grid-column:1/-1}
+.card.wide .split{display:grid;grid-template-columns:1fr 1fr}
+.card.wide .split .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line);min-height:100%}
+@media (max-width:860px){.card.wide .split{grid-template-columns:1fr}.card.wide .split .shot{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}}
+.mini{padding:22px}
+.mini h3{font-size:1.05rem;margin:0 0 .35em}
+.mini p{font-size:.93rem;margin:0;color:#cbd5e1}
+.mini .num{color:var(--sky);font-weight:700}
+
+/* trajetória */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 26px 26px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--sky)}
+.timeline li.now::before{background:var(--sky)}
+.timeline .when{color:var(--sky);font-size:.82rem;font-weight:700;letter-spacing:.06em}
+.timeline h3{margin:.15em 0 .2em;font-size:1.08rem}
+.timeline p{margin:0;color:#cbd5e1;font-size:.94rem;max-width:75ch}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:48px}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.stack{display:flex;flex-wrap:wrap;gap:8px}
+.stack span{border:1px solid var(--line);background:var(--ink2);padding:6px 12px;border-radius:10px;font-size:.86rem;color:#cbd5e1}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:18px}
+.box h3{margin:0 0 .6em;font-size:1rem}
+
+/* contato */
+.contact{background:linear-gradient(135deg,var(--blue),#0e2a6b);border-radius:24px;padding:48px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.contact h2{margin:0 0 .3em}
+.contact p{color:#dbeafe;margin:0}
+.contact .links{display:grid;gap:10px}
+.contact .links a{display:flex;justify-content:space-between;background:rgba(15,23,42,.35);border:1px solid rgba(255,255,255,.15);color:#fff;padding:14px 18px;border-radius:12px}
+.contact .links a span{color:#bfdbfe}
+.contact .links a:hover{text-decoration:none;background:rgba(15,23,42,.55)}
+@media (max-width:860px){.contact{grid-template-columns:1fr;padding:32px}}
+footer{padding:36px 0 56px;color:var(--muted);font-size:.86rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/qsi-q-mark.webp" alt="">QSI · Victor Queiroga</a>
+    <ul>
+      <li><a href="#qsi">Projetos da QSI</a></li>
+      <li><a href="#sistemas">Sistemas e web</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap top">
+    <div>
+      <div class="eyebrow">QSI · Queiroga Soluções em TI · Belo Horizonte</div>
+      <h1>Infraestrutura que <em>funciona</em>, documentada e sem improviso.</h1>
+      <p class="lead">Sou Victor Queiroga, fundador e responsável técnico da QSI. Monto rack, cabeamento, redes, Wi-Fi, VLANs, servidores e telefonia IP para pequenas e médias empresas. Também desenvolvo os sistemas e sites que rodam em cima dessa infraestrutura.</p>
+      <div class="cta">
+        <a class="btn primary" href="#qsi">Ver projetos</a>
+        <a class="btn ghost" href="https://queirogasolution.com.br">queirogasolution.com.br ↗</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="img/victor-perfil.webp" alt="Victor Queiroga, fundador da QSI">
+      <div class="tag"><b>Victor Queiroga</b>Fundador · QSI</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div><b>231</b><span>ramais SIP padronizados num PABX Issabel</span></div>
+      <div><b>34 mil</b><span>chamadas reais modeladas para BI de telefonia</span></div>
+      <div><b>60+</b><span>roteadores MikroTik operados no NOC</span></div>
+      <div><b>24 h</b><span>servidor próprio rodando sistemas e sites de clientes</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- PROJETOS DA QSI -->
+<section id="qsi">
+  <div class="wrap">
+    <div class="eyebrow">Projetos da QSI</div>
+    <h2>Trabalho de campo</h2>
+    <p class="sub">Cada entrega segue o mesmo método: levantamento antes de mexer, implantação em etapas, validação e documentação as-built para o cliente.</p>
+
+    <article class="feature">
+      <div class="body">
+        <span class="label">Destaque</span>
+        <h3>Nefroclínica — rede segmentada com VLANs</h3>
+        <p class="where">Prédio administrativo da clínica · MikroTik, switch gerenciável e Wi-Fi corporativo</p>
+        <p>A rede era plana: tudo na mesma faixa, sem separação entre gestão, setores e funcionários. A QSI redesenhou a rede em VLANs e fez a implantação por etapas, sem parar o atendimento.</p>
+        <ul class="list">
+          <li><b>Equipamentos:</b> MikroTik hEX RB750Gr3 (RouterOS 7.18), switch Intelbras S2328G-A e 2 APs Grandstream GWN7670.</li>
+          <li><b>Segmentação:</b> VLANs de gerência, corporativa e funcionários, mais uma VLAN de quarentena para as portas sem uso.</li>
+          <li><b>Regras:</b> só a rede corporativa gerencia o roteador; a de funcionários só tem internet, sem acesso a nenhuma faixa interna (RFC1918); reservas de DHCP para o switch e os APs.</li>
+          <li><b>Continuidade:</b> dois links de internet, com failover planejado.</li>
+          <li><b>Entrega:</b> scripts <code>.rsc</code> por fase, POP de implantação, as-built, diagrama e backup automático das configurações em PowerShell.</li>
+        </ul>
+        <ul class="chips"><li>MikroTik</li><li>RouterOS 7</li><li>VLAN</li><li>Wi-Fi</li><li>PowerShell</li><li>Documentação</li></ul>
+        <p style="margin-top:18px"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/rede-vlans-mikrotik">Ler a apresentação técnica completa →</a></p>
+      </div>
+      <aside class="side">
+        <h4>O que ficou registrado</h4>
+        <ol class="lessons">
+          <li>Hardening (MAC server e neighbor discovery) só depois de ligar o vlan-filtering; antes disso, o risco é ficar trancado fora do equipamento.</li>
+          <li>Regra de ICMP no <code>input</code> sempre com lista de interfaces: um accept genérico acima do drop da WAN anula o drop.</li>
+          <li>O isolamento entre redes se prova pelo contador da regra de firewall, não pelo ping.</li>
+          <li>IP de switch remoto não se troca à mão: o caminho seguro é a reserva de DHCP no roteador e um reboot com a configuração salva.</li>
+          <li>Diagnóstico de link sem sniffer: monitor, <code>pppoe-client scan</code>, torch e contadores. O tamanho dos quadros mostra como a operadora entrega o link.</li>
+        </ol>
+      </aside>
+    </article>
+
+    <div class="gallery">
+      <figure><img src="img/rack-cabeamento.webp" alt="Rack com patch panel Cat.6, cabos azuis identificados e switch PoE" loading="lazy"><figcaption><b>Cabeamento estruturado</b>Patch panel Cat.6 identificado e switch PoE</figcaption></figure>
+      <figure><img src="img/rack-completo.webp" alt="Rack equipado com distribuidor óptico, patch panels e servidores" loading="lazy"><figcaption><b>Rack completo</b>DIO, patch panels, servidores e gravadores</figcaption></figure>
+      <figure><img src="img/rack-servidores-cftv.webp" alt="Rack com servidores, gaveta KVM e NVRs de câmeras" loading="lazy"><figcaption><b>Servidores e CFTV</b>Servidores, KVM e NVRs no mesmo gabinete</figcaption></figure>
+      <figure><img src="img/sala-reuniao-poly.webp" alt="Barra de videoconferência Poly Studio, tablet de controle e microfones" loading="lazy"><figcaption><b>Sala de reunião</b>Poly Studio, painel e microfones de mesa</figcaption></figure>
+      <figure><img src="img/equipe-campo.webp" alt="Técnicos em plataforma elevatória sobre a cobertura de um galpão" loading="lazy"><figcaption><b>Instalação em campo</b>Trabalho em altura com EPI completo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SISTEMAS E WEB -->
+<section id="sistemas">
+  <div class="wrap">
+    <div class="eyebrow">Sistemas e web</div>
+    <h2>Software que roda na própria infraestrutura</h2>
+    <p class="sub">Sistemas e sites desenvolvidos e publicados pela QSI, hospedados no servidor próprio e publicados com segurança pelo Cloudflare.</p>
+
+    <div class="grid">
+      <article class="card wide">
+        <div class="split">
+          <div class="shot phone"><img src="img/agendaflor-online.webp" alt="Tela de agendamento online do AgendaFlor no celular" loading="lazy"></div>
+          <div class="body">
+            <div class="kicker">Sistema em produção</div>
+            <h3>AgendaFlor — gestão para studios de beleza</h3>
+            <p>Sistema completo para studios de beleza, com vários studios separados no mesmo banco. Está em produção e é usado no dia a dia por studios de beleza.</p>
+            <ul class="pts">
+              <li>Agenda, clientes, comissões, financeiro, caixa, planos recorrentes e estoque.</li>
+              <li><b>Agendamento online:</b> cada studio tem o próprio link, e a cliente marca sozinha em 5 passos, com os horários livres em tempo real.</li>
+              <li><b>WhatsApp automático:</b> confirmação, lembrete, cancelamento e aviso à profissional. O número do studio é conectado por QR code.</li>
+              <li>Notificações no celular, aparência personalizada por studio e e-mails transacionais em português.</li>
+              <li><b>Qualidade:</b> mais de 900 testes automatizados (628 de banco em pgTAP, 50 de API e 267 de interface), além de testes obrigatórios antes e depois de cada publicação.</li>
+            </ul>
+            <ul class="chips"><li>React</li><li>Vite</li><li>PWA</li><li>Supabase</li><li>PostgreSQL</li><li>RLS</li><li>Edge Functions</li><li>Evolution API</li></ul>
+            <div class="more"><a href="https://agendar.agendaflor.com/ms-studio">Ver o agendamento online ↗</a> <span style="color:var(--muted);font-weight:400">· código privado</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="body">
+          <div class="kicker">Infraestrutura</div>
+          <h3>Servidor próprio (self-hosted)</h3>
+          <p>Tirei sistemas e sites de clientes da Vercel, do Cloudflare Pages e do Supabase em nuvem e levei tudo para um servidor Ubuntu próprio, ligado 24 horas por dia.</p>
+          <ul class="pts">
+            <li>Docker Compose com Caddy (roteamento por domínio), Supabase completo (Postgres, Auth, Storage, Edge Functions) e Evolution API.</li>
+            <li>Publicação pelo <b>Cloudflare Tunnel</b>, sem nenhuma porta aberta no roteador: três domínios em duas contas.</li>
+            <li>Migração do banco de produção com backup antes e as mesmas contagens conferidas nas 76 tabelas.</li>
+            <li>Testes automatizados depois de cada publicação, que conferem sites, API, login, migrações, rotinas e a saúde dos contêineres.</li>
+          </ul>
+          <ul class="chips"><li>Ubuntu</li><li>Docker</li><li>Caddy</li><li>Cloudflare Tunnel</li><li>Supabase</li><li>Bash</li></ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot"><img src="img/site-qsi.webp" alt="Página inicial do site da QSI" loading="lazy"></div>
+        <div class="body">
+          <div class="kicker">Site institucional</div>
+          <h3>queirogasolution.com.br</h3>
+          <ul class="pts">
+            <li>Next.js com export estático e Tailwind, com páginas de serviço e por cidade para SEO local.</li>
+            <li>Cabeçalhos de segurança na borda (HSTS, CSP, X-Frame-Options, Permissions-Policy), DNSSEC e SSL Full (strict).</li>
+            <li>Imagens em WebP: de 4,25 MB para 184 KB. Analytics só com consentimento (LGPD).</li>
+          </ul>
+          <ul class="chips"><li>Next.js</li><li>Tailwind</li><li>Cloudflare</li><li>CSP</li><li>SEO</li></ul>
+          <div class="more"><a href="https://queirogasolution.com.br">Visitar ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot"><img src="img/site-ms.webp" alt="Página inicial do site do MS Studio" loading="lazy"></div>
+        <div class="body">
+          <div class="kicker">Site para cliente</div>
+          <h3>MS Studio — msstudiobh.com.br</h3>
+          <ul class="pts">
+            <li>Site de um studio de beleza no Barreiro (BH), em HTML, CSS e JS puros, com identidade visual delicada e feita sob medida.</li>
+            <li>SEO local: dados estruturados (BeautySalon), páginas por bairro e por serviço geradas por script Python e sitemap.</li>
+            <li>O botão "Agendar" leva direto ao agendamento online do AgendaFlor.</li>
+          </ul>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SEO local</li></ul>
+          <div class="more"><a href="https://msstudiobh.com.br">Visitar ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="body">
+          <div class="kicker">Empacotamento Linux</div>
+          <h3>Time Tracker para Ubuntu</h3>
+          <p>Aplicativo desktop de controle de horas (CustomTkinter, com ícone na bandeja e exportação em CSV, Excel e PDF), reempacotado para rodar no Ubuntu 20.04 e 22.04.</p>
+          <ul class="pts">
+            <li>Build num contêiner com glibc antiga, para o mesmo binário funcionar em versões diferentes do Ubuntu.</li>
+            <li>Ícone na bandeja do GNOME com AppIndicator, e uma versão 2 com tarefas por projeto e metas.</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>PyInstaller</li><li>Docker</li><li>GNOME</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIA -->
+<section id="experiencia">
+  <div class="wrap">
+    <div class="eyebrow">Experiência</div>
+    <h2>Casos de infraestrutura</h2>
+    <p class="sub">Projetos da minha atuação como analista de infraestrutura, com o conteúdo sanitizado: sem nome de empresa, IP, hostname, ramal ou senha. As apresentações completas estão no GitHub.</p>
+    <div class="grid three">
+      <div class="card mini"><h3>Wi-Fi travado em 100 Mbps</h3><p>Um link de 600 Mbps entregava 93 Mbps. A causa raiz era um par mal encaixado no conector do AP, que fazia a placa negociar 100 Mbps sem nenhum alarme.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/diagnostico-wifi-camada-fisica">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Telefonia IP padronizada</h3><p>Levantamento de <span class="num">231 ramais</span>, filas, troncos e URAs num PABX Issabel e padronização de codecs, com 231 de 231 conferidos.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/telefonia-ip-issabel">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Power BI sobre o CDR do PABX</h3><p>482 mil linhas do CDR viraram <span class="num">34 mil chamadas reais</span>. A taxa de atendimento real era de 52%, não os 8% da leitura crua, e a consulta ficou cerca de 65 vezes mais rápida.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/powerbi-cdr-telefonia">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Acesso com privilégio mínimo</h3><p>A equipe de dados passou a consultar o banco do PABX por views, sem enxergar as senhas SIP guardadas em texto plano. A credencial foi clonada sem expor o hash.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/acesso-dados-privilegio-minimo">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Deploy de agente via GPO</h3><p>Agente de ERP instalado por usuário em todo o parque, com script de logon idempotente em PowerShell, log e tratamento do código 3010.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/deploy-gpo-web-agent">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Inventário de endpoints</h3><p>Análise de <span class="num">76 máquinas</span> que não reportavam ao antivírus, 36 delas ainda consumindo licença: licenças recuperadas e inventário confiável.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/higiene-inventario-endpoints">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Backup de configuração de rede</h3><p>Export do roteador versionado em repositório local, mostrando o que mudou desde a última rodada.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/backup-config-rede-powershell">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Cabeçalhos de segurança e CSP</h3><p>Seis cabeçalhos aplicados na borda, com scripts de terceiros integrados sem afrouxar a política.</p><div class="more"><a href="https://github.com/VictorQueirogaToledo/apresentacoes/tree/main/hardening-cabecalhos-csp">Apresentação →</a></div></div>
+      <div class="card mini"><h3>Documentação e conformidade</h3><p>GMUDs, POPs, relatórios de incidente, plano de DR e documentação para auditorias ISO 27001, 9001 e 14001.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAJETÓRIA -->
+<section id="trajetoria">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Trajetória</div>
+      <h2>Do NOC à QSI</h2>
+      <p class="sub">O fio condutor é monitoramento e observabilidade: Zabbix e Grafana no NOC, a migração para o PRTG e, depois, painéis de servidores, links, serviços e chamados de TI.</p>
+      <ol class="timeline">
+        <li class="now"><div class="when">2026 — hoje</div><h3>Fundador · QSI (Queiroga Soluções em TI)</h3><p>Infraestrutura de TI para pequenas e médias empresas: rack e cabeamento, redes, Wi-Fi, VLANs, servidores, telefonia IP, CFTV e controle de acesso. Também sistemas e sites.</p></li>
+        <li class="now"><div class="when">Jul/2025 — hoje</div><h3>Analista de Infraestrutura · VMI Security</h3><p>Redes, Microsoft 365, AD, servidores, telefonia, projetos, documentação, auditorias ISO e suporte N1 e N2.</p></li>
+        <li><div class="when">Mar/2024 — Jul/2025</div><h3>Assistente de TI · NEC Energética</h3><p>TI do escritório, com apoio ao NOC.</p></li>
+        <li><div class="when">2023 — Mar/2024</div><h3>Assistente de TI · BEI (Brasil Energia Inteligente)</h3><p>NOC noturno e TI administrativa: Microsoft 365, SharePoint, Teams, Active Directory, NDD Print e Bitdefender GravityZone.</p></li>
+        <li><div class="when">Nov/2022 — Mar/2023</div><h3>Operador de NOC · empresa de energia</h3><p>Comunicação entre a sede e usinas hidrelétricas e solares: mais de 60 MikroTik, VLANs, links de operadora, CFTV e operação remota, em escala 12x36.</p></li>
+      </ol>
+    </div>
+    <div>
+      <div class="box">
+        <h3>Formação</h3>
+        <p style="margin:0;color:#cbd5e1">Tecnólogo em Redes de Computadores — PUC Minas (cursando)</p>
+      </div>
+      <div class="box">
+        <h3>Stack</h3>
+        <div class="stack">
+          <span>MikroTik</span><span>UniFi</span><span>Fortigate</span><span>SonicWall</span><span>Ubiquiti</span><span>Aruba</span><span>Intelbras</span><span>Grandstream</span>
+          <span>Microsoft 365</span><span>Entra ID</span><span>Active Directory</span><span>Proxmox</span><span>Hyper-V</span><span>Linux</span><span>Docker</span>
+          <span>Issabel / Asterisk</span><span>Avaya</span><span>Yealink</span><span>Poly</span><span>Hikvision</span><span>Control iD</span>
+          <span>Zabbix</span><span>Grafana</span><span>PRTG</span><span>Bitdefender</span><span>Acronis</span>
+          <span>SQL Server</span><span>MySQL / MariaDB</span><span>PostgreSQL</span><span>Power BI</span><span>PowerShell</span>
+          <span>Cloudflare</span><span>React</span><span>Next.js</span><span>Supabase</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="border-top:0;padding-top:24px">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Vamos conversar sobre a sua infraestrutura?</h2>
+        <p>Do rack pequeno de consultório ao prédio com dezenas de pontos de rede: primeiro o levantamento, depois a proposta.</p>
+      </div>
+      <div class="links">
+        <a href="https://wa.me/5531975276704?text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20da%20QSI.">WhatsApp <span>(31) 97527-6704</span></a>
+        <a href="mailto:victorqueiroga.qsi@gmail.com">E-mail <span>victorqueiroga.qsi@gmail.com</span></a>
+        <a href="https://queirogasolution.com.br">Site <span>queirogasolution.com.br</span></a>
+        <a href="https://www.instagram.com/queiroga_solutions_it">Instagram <span>@queiroga_solutions_it</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 QSI · Queiroga Soluções em TI · Belo Horizonte, MG</span>
+    <span><a href="https://victorqueirogatoledo.github.io">Portfólio pessoal</a> · <a href="https://github.com/VictorQueirogaToledo/apresentacoes">Apresentações técnicas</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
